@@ -1,0 +1,1047 @@
+{
+  "snapshot": {
+    "generated_at": "2026-12-07T19:23:59Z",
+    "timezone": "UTC",
+    "head_slot": 478702975,
+    "slots_requested": 600,
+    "blocks_scanned": 600,
+    "min_usd": 50000.0,
+    "sol_usd": 59.59,
+    "price_source": "CoinGecko API",
+    "events": [
+      {
+        "slot": 478702668,
+        "time": 1796671185,
+        "signature": "2KyReZowcftR3XjoWJ36fZVVx6oiGZ5v2oPoR8HmURmmuzUcDEMvEDihgo9ef4d7Et354VDNZNGBeD2xDFXjxK15",
+        "programs": [
+          "Comput..",
+          "Tokenk.."
+        ],
+        "kind": "TOKEN",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 6666660.006,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "smHcuBpWi4PUo4eMH17suBULzZC3r2HML9JnfJSGZgu",
+        "price_usd": 0.999915,
+        "usd": 6666093.34,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 9679513,
+          "top10_pct": 40.4661,
+          "pool": {
+            "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "name": "MONERO / USDC",
+            "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "reserve_usd": 5904420713.8779,
+            "volume_24h_usd": 765364.293006836,
+            "created_at": "2026-12-05T05:48:22Z",
+            "dex": null,
+            "age_hours": 61.59259413861111
+          },
+          "coingecko_coin_id": "usd-coin",
+          "name": "USD Coin"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702664,
+        "time": 1796671184,
+        "signature": "GkdiSsksANgQhgLqeyAAUnVvXtni7oJ9qt8uPa5U2BVhUajWzxQGpgT4RjoHsZL4TETywVTbx9TGFzD2DVZeb7S",
+        "programs": [
+          "Comput..",
+          "Tokenk.."
+        ],
+        "kind": "TOKEN",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 6666660.006,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "3NZuxdx5si74TdDygNFE3bvrYuYXwsdKYreXAiJc5hhJ",
+        "price_usd": 0.999915,
+        "usd": 6666093.34,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 9679513,
+          "top10_pct": 40.4661,
+          "pool": {
+            "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "name": "MONERO / USDC",
+            "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "reserve_usd": 5904420713.8779,
+            "volume_24h_usd": 765364.293006836,
+            "created_at": "2026-12-05T05:48:22Z",
+            "dex": null,
+            "age_hours": 61.59259413861111
+          },
+          "coingecko_coin_id": "usd-coin",
+          "name": "USD Coin"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702665,
+        "time": 1796671184,
+        "signature": "5UYKK1GYanBNTQkPsgBpUbRPhpQzXR2fxM6H5e4yaGEmHMp8P72Af5VfU4GdtYsVoeuo8tTUrZYJzkwdqTE86ie6",
+        "programs": [
+          "Comput..",
+          "Tokenk.."
+        ],
+        "kind": "TOKEN",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 6298908.9289,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "3nGBxV5piMnoUAqNUqaqhDZTpEGZm2cCZYNPndHNvGtt",
+        "price_usd": 0.999915,
+        "usd": 6298373.52,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 9679513,
+          "top10_pct": 40.4661,
+          "pool": {
+            "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "name": "MONERO / USDC",
+            "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "reserve_usd": 5904420713.8779,
+            "volume_24h_usd": 765364.293006836,
+            "created_at": "2026-12-05T05:48:22Z",
+            "dex": null,
+            "age_hours": 61.59259413861111
+          },
+          "coingecko_coin_id": "usd-coin",
+          "name": "USD Coin"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702665,
+        "time": 1796671184,
+        "signature": "5BAnbpMx3jeC79pQKFNXNmyyJpx3J3kejbJLRwZ6wgQz851eshbLgMj1wTxFHnbYdP7Tst78bWdHEFjz2JgVrB5q",
+        "programs": [
+          "Comput..",
+          "Tokenk.."
+        ],
+        "kind": "TOKEN",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 5218861.7256,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "smHcuBpWi4PUo4eMH17suBULzZC3r2HML9JnfJSGZgu",
+        "price_usd": 0.999915,
+        "usd": 5218418.12,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 9679513,
+          "top10_pct": 40.4661,
+          "pool": {
+            "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "name": "MONERO / USDC",
+            "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "reserve_usd": 5904420713.8779,
+            "volume_24h_usd": 765364.293006836,
+            "created_at": "2026-12-05T05:48:22Z",
+            "dex": null,
+            "age_hours": 61.59259413861111
+          },
+          "coingecko_coin_id": "usd-coin",
+          "name": "USD Coin"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702667,
+        "time": 1796671184,
+        "signature": "5jE8fJTyMjfg9QwroYmw8gfCYrMaUo9T7i75KmKWN51CYXUaCepoUDdvqBznbqbA45wiARJ4nhtmzPavtHJyuNnX",
+        "programs": [
+          "Comput..",
+          "Tokenk.."
+        ],
+        "kind": "TOKEN",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 3214736.2471,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "3NZuxdx5si74TdDygNFE3bvrYuYXwsdKYreXAiJc5hhJ",
+        "price_usd": 0.999915,
+        "usd": 3214462.99,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 9679513,
+          "top10_pct": 40.4661,
+          "pool": {
+            "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "name": "MONERO / USDC",
+            "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "reserve_usd": 5904420713.8779,
+            "volume_24h_usd": 765364.293006836,
+            "created_at": "2026-12-05T05:48:22Z",
+            "dex": null,
+            "age_hours": 61.59259413861111
+          },
+          "coingecko_coin_id": "usd-coin",
+          "name": "USD Coin"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702789,
+        "time": 1796671211,
+        "signature": "2aqwBGBLwD48iCoaZDBeGnMpeenYhZzioJLXQGr3ffszP3VhA9nG15BATBG1YDZTmoT6tmtwivCCYPkT7LEVZFZn",
+        "programs": [
+          "9WUyNR.."
+        ],
+        "kind": "TOKEN",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 910727.54,
+        "from": "9VsCpB37K8ixec3gjP4HFQCCgjMpWALEooX1kbZ7usQk",
+        "to": "41zCUJsKk6cMB94DDtm99qWmyMZfp4GkAhhuz4xTwePu",
+        "price_usd": 0.999915,
+        "usd": 910650.13,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 9679513,
+          "top10_pct": 40.4661,
+          "pool": {
+            "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "name": "MONERO / USDC",
+            "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "reserve_usd": 5904420713.8779,
+            "volume_24h_usd": 765364.293006836,
+            "created_at": "2026-12-05T05:48:22Z",
+            "dex": null,
+            "age_hours": 61.59259413861111
+          },
+          "coingecko_coin_id": "usd-coin",
+          "name": "USD Coin"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702927,
+        "time": 1796671241,
+        "signature": "4Ak6TT97wY5q3tJhqRpcsEUz8ZL6VnUBVrsmbGKB5BSxqcAmxrKMwx2ek1B54MYhHPGvFuYG78A2sjPUdV7Y4sbY",
+        "programs": [
+          "97V7Js.."
+        ],
+        "kind": "TOKEN",
+        "mint": "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih",
+        "symbol": "wYLDS",
+        "amount": 910727.54,
+        "from": "9VsCpB37K8ixec3gjP4HFQCCgjMpWALEooX1kbZ7usQk",
+        "to": "DT7z9w9fGJ6sH7vmGbPCa5JLi2xp6XPrL61z2gctzmHb",
+        "price_usd": 0.999125,
+        "usd": 909930.65,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 33.506493506493506,
+          "gt_verified": true,
+          "holders_count": 461,
+          "top10_pct": 99.6077,
+          "pool": {
+            "id": "solana_84AMKoo2jwkVux6iEqb1nRkjvXap72bFRdzB2my4kMvM",
+            "name": "wYLDS / USDC",
+            "address": "84AMKoo2jwkVux6iEqb1nRkjvXap72bFRdzB2my4kMvM",
+            "reserve_usd": 701.733,
+            "volume_24h_usd": 73.3438721934,
+            "created_at": "2026-10-08T13:57:47Z",
+            "dex": null,
+            "age_hours": 1445.4356496941666
+          },
+          "coingecko_coin_id": "hastra-wrapped-ylds",
+          "name": "[invalid]"
+        },
+        "flags": [
+          "thin_pool_liquidity",
+          "transfer_large_vs_pool",
+          "mint_authority_present",
+          "freeze_authority_present",
+          "concentrated_holders"
+        ]
+      },
+      {
+        "slot": 478702459,
+        "time": 1796671140,
+        "signature": "5RagWjUgQjoas2rfzhabjqKs3VCP24GUviL6cv2BptqhKpJ89KwqDTB1cKFUR77YJcote2n3bH3E2Z6hdwB6giYS",
+        "programs": [
+          "Comput..",
+          "System"
+        ],
+        "kind": "SOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 10061.435,
+        "from": "4xLpwxgYuPwPvtQjE94RLS4WZ4aD8NJYYKr2AJk99Qdg",
+        "to": "AptrdYuj2dtGYHcm1ZAMRTRXJxQMvNmMDzN81V8mZKEv",
+        "price_usd": 59.59,
+        "usd": 599560.91,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": null,
+          "freeze_authority": null,
+          "is_honeypot": null,
+          "gt_score": null,
+          "gt_verified": null,
+          "holders_count": null,
+          "top10_pct": null,
+          "pool": {},
+          "coingecko_coin_id": null,
+          "name": "Solana"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702729,
+        "time": 1796671198,
+        "signature": "3gGQ2fdBM7xQoPKgPXWH8jH1BxbmLuQZ87VTNNetcrrCb7Sgp2MmsorFoy4qkyyYEJpMg9XsTkJ5Cg1WXMUYHGW8",
+        "programs": [
+          "Comput..",
+          "SQDS4e..",
+          "System"
+        ],
+        "kind": "TOKEN",
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "symbol": "USDC",
+        "amount": 489152.2071,
+        "from": "4jMRBkpWrfhhwFYTwG3o7hmsXQwbJUwdyUX8htB6KwLJ",
+        "to": "ECJGrTZ6QYMEwiEAnL4oReWF126uc22e9Lojy9qyCjHT",
+        "price_usd": 0.999915,
+        "usd": 489110.63,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 9679513,
+          "top10_pct": 40.4661,
+          "pool": {
+            "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "name": "MONERO / USDC",
+            "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+            "reserve_usd": 5904420713.8779,
+            "volume_24h_usd": 765364.293006836,
+            "created_at": "2026-12-05T05:48:22Z",
+            "dex": null,
+            "age_hours": 61.59259413861111
+          },
+          "coingecko_coin_id": "usd-coin",
+          "name": "USD Coin"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702872,
+        "time": 1796671229,
+        "signature": "52XP4DF3xd5ywomLSMYujHvnvBqYuZzjcgXzJAsCkLNMvjkpCEwrCqfQYAbki3VmH11VPSf191hZtSd5yNqAN1Nm",
+        "programs": [
+          "Comput..",
+          "System"
+        ],
+        "kind": "SOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 1692.8931,
+        "from": "F8g3GFfCCaZjDfSAUAW3oESposRCKnf7mom7vW7mJ1VB",
+        "to": "AxiomRM2kX8uUAw3R5ZqKvvgnkN8uwvTTZw5BvYNs5uY",
+        "price_usd": 59.59,
+        "usd": 100879.5,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": null,
+          "freeze_authority": null,
+          "is_honeypot": null,
+          "gt_score": null,
+          "gt_verified": null,
+          "holders_count": null,
+          "top10_pct": null,
+          "pool": {},
+          "coingecko_coin_id": null,
+          "name": "Solana"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702620,
+        "time": 1796671174,
+        "signature": "4uGPDtUc3ZR9fQwtdvKJS4bVvit1dDcEbnfZHAp7eyi34CrxVrBenCgMF5t2PbNJZfWGESiAkpfzxKZd26SAEiKq",
+        "programs": [
+          "AToken..",
+          "Comput..",
+          "hydHwd.."
+        ],
+        "kind": "TOKEN",
+        "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "symbol": "USDT",
+        "amount": 100807.3239,
+        "from": "FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp",
+        "to": "EHcege7dok1iYs7SxL2XzDPvhg6XzMVcx2V5SkMUurJP",
+        "price_usd": 0.999684,
+        "usd": 100775.47,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 2967573,
+          "top10_pct": 61.9721,
+          "pool": {
+            "id": "solana_54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+            "name": "ANTFUN / USDT",
+            "address": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+            "reserve_usd": 8316353.695,
+            "volume_24h_usd": 183838.454711763,
+            "created_at": "2026-07-10T04:29:57Z",
+            "dex": null,
+            "age_hours": 3614.8995385830553
+          },
+          "coingecko_coin_id": "tether",
+          "name": "USDT"
+        },
+        "flags": []
+      },
+      {
+        "slot": 478702557,
+        "time": 1796671161,
+        "signature": "69jy3dKuMmFC5kfAJBDERzwsHbeqg1NhpmzbZ2qeWrJbp7VekS71utFuQEv3k3NGJW3qZwWo2NEJRLDrkse3DhZ",
+        "programs": [
+          "Comput..",
+          "System",
+          "Tokenk.."
+        ],
+        "kind": "TOKEN",
+        "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+        "symbol": "TRUMP",
+        "amount": 131871.055,
+        "from": "4xLpwxgYuPwPvtQjE94RLS4WZ4aD8NJYYKr2AJk99Qdg",
+        "to": "AptrdYuj2dtGYHcm1ZAMRTRXJxQMvNmMDzN81V8mZKEv",
+        "price_usd": 0.758377,
+        "usd": 100007.98,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "no",
+          "freeze_authority": "no",
+          "is_honeypot": "unknown",
+          "gt_score": 87.01298701298701,
+          "gt_verified": true,
+          "holders_count": 694158,
+          "top10_pct": 87.6553,
+          "pool": {
+            "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+            "name": "TRUMP / USDC",
+            "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+            "reserve_usd": 3327831.0889,
+            "volume_24h_usd": 1677061.90248998,
+            "created_at": "2025-01-18T06:53:58Z",
+            "dex": null,
+            "age_hours": 16524.499260805278
+          },
+          "coingecko_coin_id": "official-trump",
+          "name": "OFFICIAL TRUMP"
+        },
+        "flags": [
+          "concentrated_holders"
+        ]
+      },
+      {
+        "slot": 478702831,
+        "time": 1796671219,
+        "signature": "5p9DsAKjow3NB6h4pbvhd3GeiiuYTYxNAMeprVhs4XAXRUhN3XSTnPxQUZuwsrxKaDSH8LCYk6Fb9UyqopANPCiJ",
+        "programs": [
+          "Comput..",
+          "System",
+          "Tokenk.."
+        ],
+        "kind": "TOKEN",
+        "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "symbol": "USDT",
+        "amount": 72000.0,
+        "from": "2twJMB26TzUnud8Fn8JnRmqbT8YhHKMdJbmCFvkvNCrJ",
+        "to": "8KNpA3vSX62ybBpzV6y1GbcnjKTqAjZUjWewEzkchXDt",
+        "price_usd": 0.999684,
+        "usd": 71977.25,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "yes",
+          "is_honeypot": "unknown",
+          "gt_score": 79.22077922077922,
+          "gt_verified": true,
+          "holders_count": 2967573,
+          "top10_pct": 61.9721,
+          "pool": {
+            "id": "solana_54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+            "name": "ANTFUN / USDT",
+            "address": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+            "reserve_usd": 8316353.695,
+            "volume_24h_usd": 183838.454711763,
+            "created_at": "2026-07-10T04:29:57Z",
+            "dex": null,
+            "age_hours": 3614.8995385830553
+          },
+          "coingecko_coin_id": "tether",
+          "name": "USDT"
+        },
+        "flags": []
+      }
+    ],
+    "unpriced_candidates": 29346,
+    "tokens": {
+      "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v": {
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "source": "CoinGecko API",
+        "symbol": "USDC",
+        "name": "USD Coin",
+        "coingecko_coin_id": "usd-coin",
+        "onchain_price_usd": 0.999915,
+        "fdv_usd": 8503753029.1284,
+        "volume_24h_usd": 646535081.676976,
+        "gt_score": 79.22077922077922,
+        "gt_verified": true,
+        "mint_authority": "yes",
+        "freeze_authority": "yes",
+        "is_honeypot": "unknown",
+        "holders_count": 9679513,
+        "top10_pct": 40.4661,
+        "pool": {
+          "id": "solana_6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+          "name": "MONERO / USDC",
+          "address": "6nZfZE76wXYCSnRwmpQs1Dvz9QqyYNEzffDRUccHKvQy",
+          "reserve_usd": 5904420713.8779,
+          "volume_24h_usd": 765364.293006836,
+          "created_at": "2026-12-05T05:48:22Z",
+          "dex": null,
+          "age_hours": 61.59259413861111
+        },
+        "top_holders": [
+          {
+            "rank": 1,
+            "address": "7VHUFJHWu2CuExkJcJrzhQPJ2oygupTWkL2A2For4BmE",
+            "label": null,
+            "percentage": 16.8501
+          },
+          {
+            "rank": 2,
+            "address": "H8BgJgae6qhMtf7BM2JtddywSQt11WdxHHxkGLNX5hss",
+            "label": null,
+            "percentage": 13.2558
+          },
+          {
+            "rank": 3,
+            "address": "8Vkgsarud8mSc1gkzayGA7XhNQfq4wDJRxTWDgq8RaJD",
+            "label": null,
+            "percentage": 1.8673
+          },
+          {
+            "rank": 4,
+            "address": "DBD8hAwLDRQkTsu6EqviaYNGKPnsAMmQonxf7AH8ZcFY",
+            "label": null,
+            "percentage": 1.7662
+          },
+          {
+            "rank": 5,
+            "address": "E1bQJ8eMMn3zmeSewW3HQ8zmJr7KR75JonbwAtWx2bux",
+            "label": null,
+            "percentage": 1.4578
+          },
+          {
+            "rank": 6,
+            "address": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+            "label": null,
+            "percentage": 1.2099
+          },
+          {
+            "rank": 7,
+            "address": "7s1da8DduuBFqGra5bJBjpnvL5E9mGzCuMk1Qkh4or2Z",
+            "label": null,
+            "percentage": 1.1187
+          },
+          {
+            "rank": 8,
+            "address": "4Dg89gRmz8rUrTRiBP6XzfWJWtEuAxEYAWXn64AE3xvi",
+            "label": null,
+            "percentage": 0.9915
+          },
+          {
+            "rank": 9,
+            "address": "3csuXZKah5rgpb8RiwX9XfjrMxcp3u1K9mBdCwL51spj",
+            "label": null,
+            "percentage": 0.9792
+          },
+          {
+            "rank": 10,
+            "address": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+            "label": null,
+            "percentage": 0.9696
+          }
+        ]
+      },
+      "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih": {
+        "mint": "8fr7WGTVFszfyNWRMXj6fRjZZAnDwmXwEpCrtzmUkdih",
+        "source": "CoinGecko API",
+        "symbol": "wYLDS",
+        "name": "[invalid]",
+        "coingecko_coin_id": "hastra-wrapped-ylds",
+        "onchain_price_usd": 0.999125,
+        "fdv_usd": 212679055.019056,
+        "volume_24h_usd": 82.0049545832,
+        "gt_score": 33.506493506493506,
+        "gt_verified": true,
+        "mint_authority": "yes",
+        "freeze_authority": "yes",
+        "is_honeypot": "unknown",
+        "holders_count": 461,
+        "top10_pct": 99.6077,
+        "pool": {
+          "id": "solana_84AMKoo2jwkVux6iEqb1nRkjvXap72bFRdzB2my4kMvM",
+          "name": "wYLDS / USDC",
+          "address": "84AMKoo2jwkVux6iEqb1nRkjvXap72bFRdzB2my4kMvM",
+          "reserve_usd": 701.733,
+          "volume_24h_usd": 73.3438721934,
+          "created_at": "2026-10-08T13:57:47Z",
+          "dex": null,
+          "age_hours": 1445.4356496941666
+        },
+        "top_holders": [
+          {
+            "rank": 1,
+            "address": "DT7z9w9fGJ6sH7vmGbPCa5JLi2xp6XPrL61z2gctzmHb",
+            "label": null,
+            "percentage": 52.1901
+          },
+          {
+            "rank": 2,
+            "address": "3i8TH5E4Jj7CXTF9VbwhVuRkDGYLAC71T8RyRfGBc4Go",
+            "label": null,
+            "percentage": 44.904
+          },
+          {
+            "rank": 3,
+            "address": "2eyLWowHqsWNuRavNc5g6e8NZiypgJTHEvW2hMum3BNS",
+            "label": null,
+            "percentage": 2.775
+          },
+          {
+            "rank": 4,
+            "address": "BA2X9fije2WcbjwdTbBcHNrdXq813eRvHUHDYbjno64a",
+            "label": null,
+            "percentage": 0.0974
+          },
+          {
+            "rank": 5,
+            "address": "AiuRbiK8xZmeKyCw1Shk4xCeQyFcShE1KpydwNoETL1K",
+            "label": null,
+            "percentage": 0.0185
+          },
+          {
+            "rank": 6,
+            "address": "F7rv2AsFeCoAyCcAwsgNmThvaG3Rfk8uWeWhaUa2Wzuo",
+            "label": null,
+            "percentage": 0.0046
+          },
+          {
+            "rank": 7,
+            "address": "7WZWJXd1V4MAbxX47PR42tihCxdFWR1EBZiWBYzyaoEF",
+            "label": null,
+            "percentage": 0.0031
+          },
+          {
+            "rank": 8,
+            "address": "Fp8825AYWSJSZ3pNiGgDUwn3UmQZZoUGVkBwvJsYgJ6f",
+            "label": null,
+            "percentage": 0.0024
+          },
+          {
+            "rank": 9,
+            "address": "7UqyEdn56ZUwCZ14nSs6NswXLHKKtWKg4hoWRTCChsxu",
+            "label": null,
+            "percentage": 0.0006
+          },
+          {
+            "rank": 10,
+            "address": "32KSgvTw4NtTFD462bfbEu9tMoQr2JZ9Vf6BWRzzJsvq",
+            "label": null,
+            "percentage": 0.0006
+          }
+        ]
+      },
+      "So11111111111111111111111111111111111111112": {
+        "mint": "So11111111111111111111111111111111111111112",
+        "source": "CoinGecko API",
+        "symbol": "SOL",
+        "name": "Solana",
+        "notes": [
+          "Priced as Solana (CoinGecko coin id solana)."
+        ],
+        "onchain_price_usd": 59.59
+      },
+      "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB": {
+        "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+        "source": "CoinGecko API",
+        "symbol": "USDT",
+        "name": "USDT",
+        "coingecko_coin_id": "tether",
+        "onchain_price_usd": 0.999684,
+        "fdv_usd": 3824860806.95419,
+        "volume_24h_usd": 54017429.9447117,
+        "gt_score": 79.22077922077922,
+        "gt_verified": true,
+        "mint_authority": "yes",
+        "freeze_authority": "yes",
+        "is_honeypot": "unknown",
+        "holders_count": 2967573,
+        "top10_pct": 61.9721,
+        "pool": {
+          "id": "solana_54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+          "name": "ANTFUN / USDT",
+          "address": "54Vp27uLaw4wNLo5n7r4fcC6zLamoQc28xBARjss4EUJ",
+          "reserve_usd": 8316353.695,
+          "volume_24h_usd": 183838.454711763,
+          "created_at": "2026-07-10T04:29:57Z",
+          "dex": null,
+          "age_hours": 3614.8995385830553
+        },
+        "top_holders": [
+          {
+            "rank": 1,
+            "address": "A3znyaRYUvi7GbQv1pp9CqqiVo7anddU9rPKFH55V28R",
+            "label": null,
+            "percentage": 50.0651
+          },
+          {
+            "rank": 2,
+            "address": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
+            "label": null,
+            "percentage": 1.9079
+          },
+          {
+            "rank": 3,
+            "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+            "label": null,
+            "percentage": 1.6139
+          },
+          {
+            "rank": 4,
+            "address": "6LY1JzAFVZsP2a2xKrtU6znQMQ5h4i7tocWdgrkZzkzF",
+            "label": null,
+            "percentage": 1.3873
+          },
+          {
+            "rank": 5,
+            "address": "6fJxHzqAvnmsfb61Hkh7dNtUqLCaZdBtCvYq5X8BqHYj",
+            "label": null,
+            "percentage": 1.3021
+          },
+          {
+            "rank": 6,
+            "address": "3Ln6KEgLoMR2xFHfqtYazP7CxFQPDtUVVtwCVsLKVfmV",
+            "label": null,
+            "percentage": 1.2489
+          },
+          {
+            "rank": 7,
+            "address": "BmDYcavQw3hKZAvXQt5QMkj5dBtpmhCCGJkH26SRkPxA",
+            "label": null,
+            "percentage": 1.1829
+          },
+          {
+            "rank": 8,
+            "address": "8ZPaybdHeNwpoxmU1ALcbLoE3eK443Jq4emk82VCscag",
+            "label": null,
+            "percentage": 1.1351
+          },
+          {
+            "rank": 9,
+            "address": "8wM44Ryv9DFCSfkgUnPEPgnsc53arT4cnmXL6LnnC4UW",
+            "label": null,
+            "percentage": 1.1201
+          },
+          {
+            "rank": 10,
+            "address": "Cr3mmKavoXXxmbHPhve1NGo8Rz4Pu1KPCeB7TWFW1Zwp",
+            "label": null,
+            "percentage": 1.0088
+          }
+        ]
+      },
+      "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
+        "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+        "source": "CoinGecko API",
+        "symbol": "TRUMP",
+        "name": "OFFICIAL TRUMP",
+        "coingecko_coin_id": "official-trump",
+        "onchain_price_usd": 0.758377,
+        "fdv_usd": 758800923.810583,
+        "volume_24h_usd": 2395146.37596239,
+        "gt_score": 87.01298701298701,
+        "gt_verified": true,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "holders_count": 694158,
+        "top10_pct": 87.6553,
+        "pool": {
+          "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+          "name": "TRUMP / USDC",
+          "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+          "reserve_usd": 3327831.0889,
+          "volume_24h_usd": 1677061.90248998,
+          "created_at": "2025-01-18T06:53:58Z",
+          "dex": null,
+          "age_hours": 16524.499260805278
+        },
+        "top_holders": [
+          {
+            "rank": 1,
+            "address": "2RH6rUTPBJ9rUDPpuV9b8z1YL56k1tYU6Uk5ZoaEFFSK",
+            "label": null,
+            "percentage": 69.6133
+          },
+          {
+            "rank": 2,
+            "address": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+            "label": "Wallet 3",
+            "percentage": 5.7
+          },
+          {
+            "rank": 3,
+            "address": "8N2ssXZGJbvVLszanERuCJpLZd2nuADgpZwLkDDxwNnS",
+            "label": null,
+            "percentage": 3.4343
+          },
+          {
+            "rank": 4,
+            "address": "51yZyDSnec4xnUv7XLRVYcDyV4x3wUtzrDcRaYbmQU5j",
+            "label": null,
+            "percentage": 2.9779
+          },
+          {
+            "rank": 5,
+            "address": "2JEPvvG1kACwDJgacgEABnY3uiL7RLRncPW3APjNPNme",
+            "label": null,
+            "percentage": 1.8023
+          },
+          {
+            "rank": 6,
+            "address": "CBEADkb8TZAXHjVE3zwad4L995GZE7rJcacJ7asebkVG",
+            "label": null,
+            "percentage": 1.337
+          },
+          {
+            "rank": 7,
+            "address": "8Mm46CsqxiyAputDUp2cXHg41HE3BfynTeMBDwzrMZQH",
+            "label": null,
+            "percentage": 1.0119
+          },
+          {
+            "rank": 8,
+            "address": "3gd3dqgtJ4jWfBfLYTX67DALFetjc5iS72sCgRhCkW2u",
+            "label": null,
+            "percentage": 0.8325
+          },
+          {
+            "rank": 9,
+            "address": "3B7XAQrLoEMDEGvX8569F9GRb9PcXXocJmj5wvhhei9z",
+            "label": null,
+            "percentage": 0.5229
+          },
+          {
+            "rank": 10,
+            "address": "4xLpwxgYuPwPvtQjE94RLS4WZ4aD8NJYYKr2AJk99Qdg",
+            "label": null,
+            "percentage": 0.4232
+          }
+        ]
+      }
+    },
+    "rpc_label": "custom RPC"
+  },
+  "brief": {
+    "headline": "SolWhale Brief",
+    "window": "600 finalized blocks (head slot 478702975, 600 requested)",
+    "min_usd": 50000.0,
+    "sol_usd": 59.59,
+    "event_count": 13,
+    "total_usd": 31346333.83,
+    "notes": [
+      "Largest priced move in this window: $6.67M of USDC (6,666,660.01) from 8JUE..gxfF to smHc..GZgu.",
+      "1 transfer(s) involve a pool with thin liquidity relative to the move or under $25,000 reserve (CoinGecko / GeckoTerminal pool data).",
+      "29346 smaller or unlisted token-balance change(s) had no CoinGecko price and were left unvalued; they are not counted in the USD totals.",
+      "8 newly seen Solana pool(s) report 24-hour volume far above a reserve under $1,000 (CoinGecko on-chain megafilter). Those volume figures are quoted as published."
+    ],
+    "biggest": [
+      {
+        "usd": 6666093.34,
+        "symbol": "USDC",
+        "amount": 6666660.006,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "smHcuBpWi4PUo4eMH17suBULzZC3r2HML9JnfJSGZgu",
+        "signature": "2KyReZowcftR3XjoWJ36fZVVx6oiGZ5v2oPoR8HmURmmuzUcDEMvEDihgo9ef4d7Et354VDNZNGBeD2xDFXjxK15",
+        "flags": []
+      },
+      {
+        "usd": 6666093.34,
+        "symbol": "USDC",
+        "amount": 6666660.006,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "3NZuxdx5si74TdDygNFE3bvrYuYXwsdKYreXAiJc5hhJ",
+        "signature": "GkdiSsksANgQhgLqeyAAUnVvXtni7oJ9qt8uPa5U2BVhUajWzxQGpgT4RjoHsZL4TETywVTbx9TGFzD2DVZeb7S",
+        "flags": []
+      },
+      {
+        "usd": 6298373.52,
+        "symbol": "USDC",
+        "amount": 6298908.9289,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "3nGBxV5piMnoUAqNUqaqhDZTpEGZm2cCZYNPndHNvGtt",
+        "signature": "5UYKK1GYanBNTQkPsgBpUbRPhpQzXR2fxM6H5e4yaGEmHMp8P72Af5VfU4GdtYsVoeuo8tTUrZYJzkwdqTE86ie6",
+        "flags": []
+      },
+      {
+        "usd": 5218418.12,
+        "symbol": "USDC",
+        "amount": 5218861.7256,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "smHcuBpWi4PUo4eMH17suBULzZC3r2HML9JnfJSGZgu",
+        "signature": "5BAnbpMx3jeC79pQKFNXNmyyJpx3J3kejbJLRwZ6wgQz851eshbLgMj1wTxFHnbYdP7Tst78bWdHEFjz2JgVrB5q",
+        "flags": []
+      },
+      {
+        "usd": 3214462.99,
+        "symbol": "USDC",
+        "amount": 3214736.2471,
+        "from": "8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF",
+        "to": "3NZuxdx5si74TdDygNFE3bvrYuYXwsdKYreXAiJc5hhJ",
+        "signature": "5jE8fJTyMjfg9QwroYmw8gfCYrMaUo9T7i75KmKWN51CYXUaCepoUDdvqBznbqbA45wiARJ4nhtmzPavtHJyuNnX",
+        "flags": []
+      }
+    ],
+    "thin_liquidity": [
+      {
+        "usd": 909930.65,
+        "symbol": "wYLDS",
+        "signature": "4Ak6TT97wY5q3tJhqRpcsEUz8ZL6VnUBVrsmbGKB5BSxqcAmxrKMwx2ek1B54MYhHPGvFuYG78A2sjPUdV7Y4sbY",
+        "reserve_usd": 701.733,
+        "flags": [
+          "thin_pool_liquidity",
+          "transfer_large_vs_pool",
+          "mint_authority_present",
+          "freeze_authority_present",
+          "concentrated_holders"
+        ]
+      }
+    ],
+    "new_pools_in_events": [],
+    "notable_new_pools": [
+      {
+        "name": "QRL / SOL",
+        "address": "F5Y3cT58Mn7DBcoyrejuBRKmyRMH5VRKMWCiMm18aiNJ",
+        "reserve_usd": 5.7449,
+        "volume_24h_usd": 32157481.7251118,
+        "created_at": "2026-12-07T07:28:14Z",
+        "age_hours": 11.929398503888889,
+        "dex": null
+      },
+      {
+        "name": "GAYTES / SOL",
+        "address": "5P4kp6EUukNCc8Js49K2WEzv1cg2JVkevqyM8g4ZHsr8",
+        "reserve_usd": 2.041253208e-06,
+        "volume_24h_usd": 29727898.3361357,
+        "created_at": "2026-12-06T19:29:06Z",
+        "age_hours": 23.914954063611113,
+        "dex": null
+      },
+      {
+        "name": "MONA / SOL",
+        "address": "2UCPWa1iZ17wPYkcLEARFwcpWKVDC4keacDXsE2zm3SD",
+        "reserve_usd": 1.955516699e-06,
+        "volume_24h_usd": 29666067.7510952,
+        "created_at": "2026-12-06T19:27:12Z",
+        "age_hours": 23.94662073222222,
+        "dex": null
+      },
+      {
+        "name": "LCAI / SOL",
+        "address": "3ZgQ8tZ8YMPxsRKeWAGS3hJvF8gfjRfJysYSiN6fcWJs",
+        "reserve_usd": 1.446110653e-06,
+        "volume_24h_usd": 27445696.0041845,
+        "created_at": "2026-12-07T07:38:06Z",
+        "age_hours": 11.76495406777778,
+        "dex": null
+      },
+      {
+        "name": "QRL / SOL",
+        "address": "4hjyiiBNdYhaTBBdatDoGYAnsXFSvvpKTgXUUJ2vm718",
+        "reserve_usd": 6.3936,
+        "volume_24h_usd": 24482735.8928831,
+        "created_at": "2026-12-07T03:10:16Z",
+        "age_hours": 16.228842957777776,
+        "dex": null
+      },
+      {
+        "name": "QRL / SOL",
+        "address": "4vvTL94eJ6KV5KpfNc8AqPVuAou5Cb97eWUU4ftC4ZaJ",
+        "reserve_usd": 1.317925729e-06,
+        "volume_24h_usd": 21025596.9364924,
+        "created_at": "2026-12-07T01:24:07Z",
+        "age_hours": 17.998009625555554,
+        "dex": null
+      },
+      {
+        "name": "ACR / SOL",
+        "address": "4EbngECp4pPYWbWss6XWePJxbZXNijoVdryuchx5iibo",
+        "reserve_usd": 8.425187123e-07,
+        "volume_24h_usd": 20862894.9763048,
+        "created_at": "2026-12-07T11:58:51Z",
+        "age_hours": 7.419120737777778,
+        "dex": null
+      },
+      {
+        "name": "QTC / SOL",
+        "address": "A62udbhnDsCttjXvH8mDMZf5kdmVapakJ2FHBddw9i39",
+        "reserve_usd": 8.581507204e-07,
+        "volume_24h_usd": 20807925.1583917,
+        "created_at": "2026-12-07T07:05:26Z",
+        "age_hours": 12.309398516944444,
+        "dex": null
+      }
+    ]
+  }
+}

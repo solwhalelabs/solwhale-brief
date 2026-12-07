@@ -1,0 +1,14 @@
+out/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.venv/
+venv/
+id.json
+*-keypair.json
+*keypair*.json
+.DS_Store

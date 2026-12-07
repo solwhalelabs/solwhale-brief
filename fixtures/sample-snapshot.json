@@ -1,0 +1,98 @@
+{
+  "snapshot": {
+    "generated_at": "2026-12-07T18:00:00Z",
+    "timezone": "UTC",
+    "head_slot": 123456789,
+    "slots_requested": 40,
+    "blocks_scanned": 38,
+    "min_usd": 50000,
+    "sol_usd": 140.25,
+    "price_source": "CoinGecko API",
+    "rpc_label": "public Solana RPC",
+    "unpriced_candidates": 1,
+    "events": [
+      {
+        "slot": 123456700,
+        "time": 1765126800,
+        "signature": "SigExample111111111111111111111111111111111111111111111111111",
+        "programs": [
+          "System"
+        ],
+        "kind": "SOL",
+        "mint": "So11111111111111111111111111111111111111112",
+        "symbol": "SOL",
+        "amount": 1000.0,
+        "from": "FromAddress111111111111111111111111111111111",
+        "to": "ToAddress11111111111111111111111111111111111",
+        "price_usd": 140.25,
+        "usd": 140250.0,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": null,
+          "freeze_authority": null,
+          "is_honeypot": null,
+          "gt_score": null,
+          "gt_verified": null,
+          "holders_count": null,
+          "top10_pct": null,
+          "pool": {},
+          "name": "Solana"
+        },
+        "flags": []
+      },
+      {
+        "slot": 123456710,
+        "time": 1765126900,
+        "signature": "SigExample222222222222222222222222222222222222222222222222222",
+        "programs": [
+          "Raydium AMM"
+        ],
+        "kind": "TOKEN",
+        "mint": "TokenMint11111111111111111111111111111111111",
+        "symbol": "TEST",
+        "amount": 500000.0,
+        "from": "FromAddress222222222222222222222222222222222",
+        "to": "ToAddress22222222222222222222222222222222222",
+        "price_usd": 0.2,
+        "usd": 100000.0,
+        "price_source": "CoinGecko API",
+        "context": {
+          "mint_authority": "yes",
+          "freeze_authority": "no",
+          "is_honeypot": "unknown",
+          "gt_score": 61.0,
+          "gt_verified": false,
+          "holders_count": 1200,
+          "top10_pct": 55.0,
+          "pool": {
+            "name": "TEST / SOL",
+            "reserve_usd": 8000,
+            "age_hours": 6,
+            "created_at": "2026-12-07T12:00:00Z"
+          },
+          "name": "Test Token"
+        },
+        "flags": [
+          "thin_pool_liquidity",
+          "transfer_large_vs_pool",
+          "new_pool",
+          "mint_authority_present",
+          "concentrated_holders"
+        ]
+      }
+    ],
+    "tokens": {}
+  },
+  "brief": {
+    "notable_new_pools": [
+      {
+        "name": "NEW / SOL",
+        "dex": "raydium",
+        "reserve_usd": 12000,
+        "volume_24h_usd": 90000,
+        "age_hours": 3.2,
+        "address": "PoolAddr11111111111111111111111111111111111"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolWhale Brief — CoinGecko-priced whale transfers</title>
+<meta name="description" content="Read-only brief of large Solana transfers, priced with CoinGecko and annotated with GeckoTerminal pool, token-flag and holder data.">
+<style>
+:root {
+  --bg:#0b1020; --card:#141a2e; --ink:#e8eaf2; --muted:#9aa3b8; --line:#232a44;
+  --accent:#8b7cff; --warn:#e6b45c; --ok:#7dcea0; --light:#f4f6fb;
+}
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.45 ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { text-decoration:underline; }
+header { padding:2.2rem 1.4rem 1rem; max-width:1120px; margin:0 auto; }
+h1 { font-size:2rem; margin:0 0 .4rem; letter-spacing:-0.02em; }
+.sub { color:var(--muted); max-width:48rem; }
+.wrap { max-width:1120px; margin:0 auto; padding:0 1.4rem 3rem; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1.1rem 1.2rem; margin:1rem 0; }
+.stats { display:flex; flex-wrap:wrap; gap:1rem; }
+.stat { min-width:9rem; }
+.stat b { display:block; font-size:1.35rem; }
+.stat span { color:var(--muted); font-size:.85rem; }
+h2 { font-size:1.15rem; margin:0 0 .8rem; }
+ol.notes, ul.notes { margin:.2rem 0 .6rem 1.2rem; }
+.bar { display:flex; gap:10px; align-items:center; margin:6px 0; }
+.bar span { width:240px; font-size:.82rem; color:var(--muted); }
+.bar i { background:var(--accent); height:12px; display:block; border-radius:6px; }
+.bar b { font-size:.9rem; }
+table { width:100%; border-collapse:collapse; font-size:.88rem; }
+th, td { text-align:left; padding:.55rem .45rem; border-bottom:1px solid var(--line); vertical-align:top; }
+th { color:var(--muted); font-weight:600; font-size:.75rem; text-transform:uppercase; letter-spacing:.04em; }
+.muted { color:var(--muted); font-size:.78rem; }
+.tag { display:inline-block; background:#2a2248; color:#d9d2ff; border-radius:999px; padding:.12rem .5rem; margin:0 4px 4px 0; font-size:.72rem; }
+.attr { background:var(--light); color:#0d1217; border-radius:14px; padding:1rem 1.1rem; margin:1.4rem 0 0; }
+.attr p { margin:.2rem 0 .6rem; font-size:.92rem; }
+.attr .row { display:flex; flex-wrap:wrap; gap:1.4rem; align-items:center; }
+.attr img { height:28px; width:auto; display:block; }
+.disc { color:var(--muted); font-size:.82rem; margin-top:1.2rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>SolWhale Brief</h1>
+  <p class="sub">A read-only look at large Solana transfers in a recent finalized-block window.
+  Each move is priced with the CoinGecko API. Pool liquidity, pool age, token flags and holder
+  concentration come from CoinGecko / GeckoTerminal on-chain endpoints.</p>
+</header>
+<div class="wrap">
+  <section class="card stats">
+    <div class="stat"><b>$31.35M</b><span>priced volume in window</span></div>
+    <div class="stat"><b>13</b><span>transfers ≥ $50,000</span></div>
+    <div class="stat"><b>600</b><span>finalized blocks read</span></div>
+    <div class="stat"><b>$59.59</b><span>SOL price (CoinGecko)</span></div>
+  </section>
+  <section class="card">
+    <h2>What this window shows</h2>
+    <p class="muted">600 finalized blocks (head slot 478702975, 600 requested). Snapshot 2026-12-07T19:23:59Z. Solana data from custom RPC (read-only). Prices and context from CoinGecko API.</p>
+    <ol class="notes"><li>Largest priced move in this window: $6.67M of USDC (6,666,660.01) from 8JUE..gxfF to smHc..GZgu.</li><li>1 transfer(s) involve a pool with thin liquidity relative to the move or under $25,000 reserve (CoinGecko / GeckoTerminal pool data).</li><li>29346 smaller or unlisted token-balance change(s) had no CoinGecko price and were left unvalued; they are not counted in the USD totals.</li><li>8 newly seen Solana pool(s) report 24-hour volume far above a reserve under $1,000 (CoinGecko on-chain megafilter). Those volume figures are quoted as published.</li></ol>
+  </section>
+  <section class="card">
+    <h2>Largest priced moves</h2>
+    <div class='bar'><span>USDC 8JUE..gxfF&rarr;smHc..GZgu</span><i style='width:100%'></i><b>$6.67M</b></div><div class='bar'><span>USDC 8JUE..gxfF&rarr;3NZu..5hhJ</span><i style='width:100%'></i><b>$6.67M</b></div><div class='bar'><span>USDC 8JUE..gxfF&rarr;3nGB..vGtt</span><i style='width:94%'></i><b>$6.30M</b></div><div class='bar'><span>USDC 8JUE..gxfF&rarr;smHc..GZgu</span><i style='width:78%'></i><b>$5.22M</b></div><div class='bar'><span>USDC 8JUE..gxfF&rarr;3NZu..5hhJ</span><i style='width:48%'></i><b>$3.21M</b></div><div class='bar'><span>USDC 9VsC..usQk&rarr;41zC..wePu</span><i style='width:13%'></i><b>$910,650</b></div><div class='bar'><span>wYLDS 9VsC..usQk&rarr;DT7z..zmHb</span><i style='width:13%'></i><b>$909,931</b></div><div class='bar'><span>SOL 4xLp..9Qdg&rarr;Aptr..ZKEv</span><i style='width:8%'></i><b>$599,561</b></div>
+    <p class="muted">Price data by CoinGecko. Not financial advice. The transfer heuristic pairs the largest net outflow with the largest net inflow in a transaction, so swaps or internal moves can appear as transfers.</p>
+  </section>
+  <section class="card">
+    <h2>Transfers with CoinGecko context</h2>
+    <table>
+      <thead><tr>
+        <th>Time (UTC)</th><th>USD</th><th>Asset</th><th>From → To</th>
+        <th>Deepest listed pool / age</th><th>Token flags</th><th>Top 10 holders</th><th>Notes</th><th>Tx</th>
+      </tr></thead>
+      <tbody>
+        <tr><td>2026-12-07 19:19 UTC</td><td>$6.67M</td><td>USDC<div class='muted'>6,666,660.01</div></td><td><a href='https://solscan.io/account/8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF'>8JUE..gxfF</a> → <a href='https://solscan.io/account/smHcuBpWi4PUo4eMH17suBULzZC3r2HML9JnfJSGZgu'>smHc..GZgu</a></td><td>$5904.42M<div class='muted'>age 2.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>40.5%</td><td>—</td><td><a href='https://solscan.io/tx/2KyReZowcftR3XjoWJ36fZVVx6oiGZ5v2oPoR8HmURmmuzUcDEMvEDihgo9ef4d7Et354VDNZNGBeD2xDFXjxK15'>2KyReZowcf..</a></td></tr><tr><td>2026-12-07 19:19 UTC</td><td>$6.67M</td><td>USDC<div class='muted'>6,666,660.01</div></td><td><a href='https://solscan.io/account/8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF'>8JUE..gxfF</a> → <a href='https://solscan.io/account/3NZuxdx5si74TdDygNFE3bvrYuYXwsdKYreXAiJc5hhJ'>3NZu..5hhJ</a></td><td>$5904.42M<div class='muted'>age 2.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>40.5%</td><td>—</td><td><a href='https://solscan.io/tx/GkdiSsksANgQhgLqeyAAUnVvXtni7oJ9qt8uPa5U2BVhUajWzxQGpgT4RjoHsZL4TETywVTbx9TGFzD2DVZeb7S'>GkdiSsksAN..</a></td></tr><tr><td>2026-12-07 19:19 UTC</td><td>$6.30M</td><td>USDC<div class='muted'>6,298,908.93</div></td><td><a href='https://solscan.io/account/8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF'>8JUE..gxfF</a> → <a href='https://solscan.io/account/3nGBxV5piMnoUAqNUqaqhDZTpEGZm2cCZYNPndHNvGtt'>3nGB..vGtt</a></td><td>$5904.42M<div class='muted'>age 2.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>40.5%</td><td>—</td><td><a href='https://solscan.io/tx/5UYKK1GYanBNTQkPsgBpUbRPhpQzXR2fxM6H5e4yaGEmHMp8P72Af5VfU4GdtYsVoeuo8tTUrZYJzkwdqTE86ie6'>5UYKK1GYan..</a></td></tr><tr><td>2026-12-07 19:19 UTC</td><td>$5.22M</td><td>USDC<div class='muted'>5,218,861.73</div></td><td><a href='https://solscan.io/account/8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF'>8JUE..gxfF</a> → <a href='https://solscan.io/account/smHcuBpWi4PUo4eMH17suBULzZC3r2HML9JnfJSGZgu'>smHc..GZgu</a></td><td>$5904.42M<div class='muted'>age 2.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>40.5%</td><td>—</td><td><a href='https://solscan.io/tx/5BAnbpMx3jeC79pQKFNXNmyyJpx3J3kejbJLRwZ6wgQz851eshbLgMj1wTxFHnbYdP7Tst78bWdHEFjz2JgVrB5q'>5BAnbpMx3j..</a></td></tr><tr><td>2026-12-07 19:19 UTC</td><td>$3.21M</td><td>USDC<div class='muted'>3,214,736.25</div></td><td><a href='https://solscan.io/account/8JUEoHNMbWM4eegcMvx6ZQJt3V3fbo8JNjpWiCtJgxfF'>8JUE..gxfF</a> → <a href='https://solscan.io/account/3NZuxdx5si74TdDygNFE3bvrYuYXwsdKYreXAiJc5hhJ'>3NZu..5hhJ</a></td><td>$5904.42M<div class='muted'>age 2.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>40.5%</td><td>—</td><td><a href='https://solscan.io/tx/5jE8fJTyMjfg9QwroYmw8gfCYrMaUo9T7i75KmKWN51CYXUaCepoUDdvqBznbqbA45wiARJ4nhtmzPavtHJyuNnX'>5jE8fJTyMj..</a></td></tr><tr><td>2026-12-07 19:20 UTC</td><td>$910,650</td><td>USDC<div class='muted'>910,727.54</div></td><td><a href='https://solscan.io/account/9VsCpB37K8ixec3gjP4HFQCCgjMpWALEooX1kbZ7usQk'>9VsC..usQk</a> → <a href='https://solscan.io/account/41zCUJsKk6cMB94DDtm99qWmyMZfp4GkAhhuz4xTwePu'>41zC..wePu</a></td><td>$5904.42M<div class='muted'>age 2.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>40.5%</td><td>—</td><td><a href='https://solscan.io/tx/2aqwBGBLwD48iCoaZDBeGnMpeenYhZzioJLXQGr3ffszP3VhA9nG15BATBG1YDZTmoT6tmtwivCCYPkT7LEVZFZn'>2aqwBGBLwD..</a></td></tr><tr><td>2026-12-07 19:20 UTC</td><td>$909,931</td><td>wYLDS<div class='muted'>910,727.54</div></td><td><a href='https://solscan.io/account/9VsCpB37K8ixec3gjP4HFQCCgjMpWALEooX1kbZ7usQk'>9VsC..usQk</a> → <a href='https://solscan.io/account/DT7z9w9fGJ6sH7vmGbPCa5JLi2xp6XPrL61z2gctzmHb'>DT7z..zmHb</a></td><td>$701.73<div class='muted'>age 60.2 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 34</div></td><td>99.6%</td><td><span class='tag'>Thin pool liquidity</span> <span class='tag'>Transfer is large vs pool reserve</span> <span class='tag'>Mint authority listed as present</span> <span class='tag'>Freeze authority listed as present</span> <span class='tag'>Top 10 holders ≥ 50% of supply</span></td><td><a href='https://solscan.io/tx/4Ak6TT97wY5q3tJhqRpcsEUz8ZL6VnUBVrsmbGKB5BSxqcAmxrKMwx2ek1B54MYhHPGvFuYG78A2sjPUdV7Y4sbY'>4Ak6TT97wY..</a></td></tr><tr><td>2026-12-07 19:19 UTC</td><td>$599,561</td><td>SOL<div class='muted'>10,061.43</div></td><td><a href='https://solscan.io/account/4xLpwxgYuPwPvtQjE94RLS4WZ4aD8NJYYKr2AJk99Qdg'>4xLp..9Qdg</a> → <a href='https://solscan.io/account/AptrdYuj2dtGYHcm1ZAMRTRXJxQMvNmMDzN81V8mZKEv'>Aptr..ZKEv</a></td><td>—<div class='muted'>age —</div></td><td>mint —<br>freeze —<div class='muted'>honeypot —; GT Score —</div></td><td>—</td><td>—</td><td><a href='https://solscan.io/tx/5RagWjUgQjoas2rfzhabjqKs3VCP24GUviL6cv2BptqhKpJ89KwqDTB1cKFUR77YJcote2n3bH3E2Z6hdwB6giYS'>5RagWjUgQj..</a></td></tr><tr><td>2026-12-07 19:19 UTC</td><td>$489,111</td><td>USDC<div class='muted'>489,152.21</div></td><td><a href='https://solscan.io/account/4jMRBkpWrfhhwFYTwG3o7hmsXQwbJUwdyUX8htB6KwLJ'>4jMR..KwLJ</a> → <a href='https://solscan.io/account/ECJGrTZ6QYMEwiEAnL4oReWF126uc22e9Lojy9qyCjHT'>ECJG..CjHT</a></td><td>$5904.42M<div class='muted'>age 2.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>40.5%</td><td>—</td><td><a href='https://solscan.io/tx/3gGQ2fdBM7xQoPKgPXWH8jH1BxbmLuQZ87VTNNetcrrCb7Sgp2MmsorFoy4qkyyYEJpMg9XsTkJ5Cg1WXMUYHGW8'>3gGQ2fdBM7..</a></td></tr><tr><td>2026-12-07 19:20 UTC</td><td>$100,880</td><td>SOL<div class='muted'>1,692.89</div></td><td><a href='https://solscan.io/account/F8g3GFfCCaZjDfSAUAW3oESposRCKnf7mom7vW7mJ1VB'>F8g3..J1VB</a> → <a href='https://solscan.io/account/AxiomRM2kX8uUAw3R5ZqKvvgnkN8uwvTTZw5BvYNs5uY'>Axio..s5uY</a></td><td>—<div class='muted'>age —</div></td><td>mint —<br>freeze —<div class='muted'>honeypot —; GT Score —</div></td><td>—</td><td>—</td><td><a href='https://solscan.io/tx/52XP4DF3xd5ywomLSMYujHvnvBqYuZzjcgXzJAsCkLNMvjkpCEwrCqfQYAbki3VmH11VPSf191hZtSd5yNqAN1Nm'>52XP4DF3xd..</a></td></tr><tr><td>2026-12-07 19:19 UTC</td><td>$100,775</td><td>USDT<div class='muted'>100,807.32</div></td><td><a href='https://solscan.io/account/FkaLnX17cXZGyeu3kZGdHCNdFMJJzBrPPYVvd18B3MZp'>FkaL..3MZp</a> → <a href='https://solscan.io/account/EHcege7dok1iYs7SxL2XzDPvhg6XzMVcx2V5SkMUurJP'>EHce..urJP</a></td><td>$8.32M<div class='muted'>age 150.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>62.0%</td><td>—</td><td><a href='https://solscan.io/tx/4uGPDtUc3ZR9fQwtdvKJS4bVvit1dDcEbnfZHAp7eyi34CrxVrBenCgMF5t2PbNJZfWGESiAkpfzxKZd26SAEiKq'>4uGPDtUc3Z..</a></td></tr><tr><td>2026-12-07 19:19 UTC</td><td>$100,008</td><td>TRUMP<div class='muted'>131,871.05</div></td><td><a href='https://solscan.io/account/4xLpwxgYuPwPvtQjE94RLS4WZ4aD8NJYYKr2AJk99Qdg'>4xLp..9Qdg</a> → <a href='https://solscan.io/account/AptrdYuj2dtGYHcm1ZAMRTRXJxQMvNmMDzN81V8mZKEv'>Aptr..ZKEv</a></td><td>$3.33M<div class='muted'>age 688.5 d</div></td><td>mint no<br>freeze no<div class='muted'>honeypot unknown; GT Score 87</div></td><td>87.7%</td><td><span class='tag'>Top 10 holders ≥ 50% of supply</span></td><td><a href='https://solscan.io/tx/69jy3dKuMmFC5kfAJBDERzwsHbeqg1NhpmzbZ2qeWrJbp7VekS71utFuQEv3k3NGJW3qZwWo2NEJRLDrkse3DhZ'>69jy3dKuMm..</a></td></tr><tr><td>2026-12-07 19:20 UTC</td><td>$71,977</td><td>USDT<div class='muted'>72,000.00</div></td><td><a href='https://solscan.io/account/2twJMB26TzUnud8Fn8JnRmqbT8YhHKMdJbmCFvkvNCrJ'>2twJ..NCrJ</a> → <a href='https://solscan.io/account/8KNpA3vSX62ybBpzV6y1GbcnjKTqAjZUjWewEzkchXDt'>8KNp..hXDt</a></td><td>$8.32M<div class='muted'>age 150.6 d</div></td><td>mint yes<br>freeze yes<div class='muted'>honeypot unknown; GT Score 79</div></td><td>62.0%</td><td>—</td><td><a href='https://solscan.io/tx/5p9DsAKjow3NB6h4pbvhd3GeiiuYTYxNAMeprVhs4XAXRUhN3XSTnPxQUZuwsrxKaDSH8LCYk6Fb9UyqopANPCiJ'>5p9DsAKjow..</a></td></tr>
+      </tbody>
+    </table>
+    <p class="muted">Mint / freeze authority, honeypot flag, GT Score, holder count and top-10 share are quoted from CoinGecko Token Info. Pool reserve and age are the deepest top pool CoinGecko returned for that mint; that pool is not necessarily the venue of this transfer. "—" means the endpoint did not return that field.</p>
+  </section>
+  <section class="card">
+    <h2>Notable new Solana pools (last 24 hours)</h2>
+    <p class="muted">From the CoinGecko on-chain megafilter, network id <code>solana</code>, pools first seen in the last 24 hours, ordered by 24-hour volume. On-chain data provided by GeckoTerminal.</p>
+    <table>
+      <thead><tr><th>Pool</th><th>DEX</th><th>Reserve</th><th>24h volume</th><th>Age</th><th>Address</th></tr></thead>
+      <tbody><tr><td>QRL / SOL</td><td>—</td><td>$5.74</td><td>$32.16M</td><td>11.9 h</td><td>F5Y3cT58..</td></tr><tr><td>GAYTES / SOL</td><td>—</td><td>$0.000002</td><td>$29.73M</td><td>23.9 h</td><td>5P4kp6EU..</td></tr><tr><td>MONA / SOL</td><td>—</td><td>$0.000002</td><td>$29.67M</td><td>23.9 h</td><td>2UCPWa1i..</td></tr><tr><td>LCAI / SOL</td><td>—</td><td>$0.000001</td><td>$27.45M</td><td>11.8 h</td><td>3ZgQ8tZ8..</td></tr><tr><td>QRL / SOL</td><td>—</td><td>$6.39</td><td>$24.48M</td><td>16.2 h</td><td>4hjyiiBN..</td></tr><tr><td>QRL / SOL</td><td>—</td><td>$0.000001</td><td>$21.03M</td><td>18.0 h</td><td>4vvTL94e..</td></tr><tr><td>ACR / SOL</td><td>—</td><td>$0.000001</td><td>$20.86M</td><td>7.4 h</td><td>4EbngECp..</td></tr><tr><td>QTC / SOL</td><td>—</td><td>$0.000001</td><td>$20.81M</td><td>12.3 h</td><td>A62udbhn..</td></tr></tbody>
+    </table>
+  </section>
+  <section class="attr" id="attribution">
+    <p><strong>Data provided by CoinGecko.</strong> On-chain data provided by GeckoTerminal. Official logos from the <a href="https://brand.coingecko.com/resources/brand-kit">CoinGecko brand kit</a>.</p>
+    <div class="row">
+      <a href="https://www.coingecko.com?utm_source=solwhale-brief&utm_medium=referral" title="CoinGecko"><img src="assets/coingecko-lockup.svg" alt="CoinGecko"></a>
+      <a href="https://www.geckoterminal.com?utm_source=solwhale-brief&utm_medium=referral" title="GeckoTerminal"><img src="assets/geckoterminal-lockup.svg" alt="GeckoTerminal"></a>
+      <a href="https://www.coingecko.com/en/api?utm_source=solwhale-brief&utm_medium=referral">CoinGecko API</a>
+    </div>
+  </section>
+  <p class="disc">SolWhale Brief is a SolWhale Labs project. It is read-only: it never asks for a wallet, never signs, and never holds keys. Figures are a sample of recent finalized blocks, not a complete chain index. This is not financial advice and not a recommendation to buy, sell or hold any asset.</p>
+</div>
+</body>
+</html>
