@@ -6,7 +6,7 @@ A public, read-only brief of large Solana transfers. It reads finalized blocks, 
 
 **Data provided by CoinGecko.** On-chain data provided by GeckoTerminal.
 
-The committed snapshot in [`docs/`](docs/) is the live demo (open [`docs/index.html`](docs/index.html) or the GitHub Pages URL once it is published). Re-running the scanner is optional.
+The committed snapshot in [`docs/`](docs/) is the live demo: [https://solwhalelabs.com/solwhale-brief/](https://solwhalelabs.com/solwhale-brief/) (or open [`docs/index.html`](docs/index.html) in a browser). Re-running the scanner is optional.
 
 ## Screenshots
 
