@@ -685,7 +685,7 @@ def render_html(snapshot: dict, brief: dict) -> str:
             f" → <a href='https://solscan.io/account/{html.escape(e['to'])}'>{html.escape(short(e['to']))}</a></td>"
             f"<td>{html.escape(reserve)}<div class='muted'>age {html.escape(age)}</div></td>"
             f"<td>mint {html.escape(str(mint_a))}<br>freeze {html.escape(str(freeze_a))}"
-            f"<div class='muted'>honeypot {html.escape(str(hp))}; GT Score {html.escape(gt)}</div></td>"
+            f"<div class='muted'>honeypot {html.escape(str(hp))}; GT rating {html.escape(gt)}</div></td>"
             f"<td>{html.escape(top10)}</td>"
             f"<td>{flags}</td>"
             f"<td><a href='https://solscan.io/tx/{html.escape(e['signature'])}'>{html.escape(e['signature'][:10])}..</a></td>"
@@ -747,6 +747,7 @@ th {{ color:var(--muted); font-weight:600; font-size:.75rem; text-transform:uppe
 .attr p {{ margin:.2rem 0 .6rem; font-size:.92rem; }}
 .attr .row {{ display:flex; flex-wrap:wrap; gap:1.4rem; align-items:center; }}
 .attr img {{ height:28px; width:auto; display:block; }}
+.attr .cgchip {{ background:#0d1217; border-radius:8px; padding:.35rem .6rem; display:inline-flex; align-items:center; }}
 .disc {{ color:var(--muted); font-size:.82rem; margin-top:1.2rem; }}
 </style>
 </head>
@@ -772,7 +773,7 @@ th {{ color:var(--muted); font-weight:600; font-size:.75rem; text-transform:uppe
   <section class="card">
     <h2>Largest priced moves</h2>
     {''.join(bars) or '<p class="muted">None in this window.</p>'}
-    <p class="muted">Price data by CoinGecko. Not financial advice. The transfer heuristic pairs the largest net outflow with the largest net inflow in a transaction, so swaps or internal moves can appear as transfers.</p>
+    <p class="muted">Price data by CoinGecko. Not financial advice. The transfer heuristic pairs the largest net outflow with the largest net inflow in a transaction, so swaps or moves between accounts of the same entity can appear as transfers.</p>
   </section>
   <section class="card">
     <h2>Transfers with CoinGecko context</h2>
@@ -785,7 +786,7 @@ th {{ color:var(--muted); font-weight:600; font-size:.75rem; text-transform:uppe
         {''.join(rows) or '<tr><td colspan="9" class="muted">No priced events in this snapshot.</td></tr>'}
       </tbody>
     </table>
-    <p class="muted">Mint / freeze authority, honeypot flag, GT Score, holder count and top-10 share are quoted from CoinGecko Token Info. Pool reserve and age are the deepest top pool CoinGecko returned for that mint; that pool is not necessarily the venue of this transfer. "—" means the endpoint did not return that field.</p>
+    <p class="muted">Mint / freeze authority, honeypot flag, GT rating, holder count and top-10 share are quoted from CoinGecko Token Info. Pool reserve and age are the deepest top pool CoinGecko returned for that mint; that pool is not necessarily the venue of this transfer. "—" means the endpoint did not return that field.</p>
   </section>
   <section class="card">
     <h2>Notable new Solana pools (last 24 hours)</h2>
@@ -798,7 +799,7 @@ th {{ color:var(--muted); font-weight:600; font-size:.75rem; text-transform:uppe
   <section class="attr" id="attribution">
     <p><strong>Data provided by CoinGecko.</strong> On-chain data provided by GeckoTerminal. Official logos from the <a href="https://brand.coingecko.com/resources/brand-kit">CoinGecko brand kit</a>.</p>
     <div class="row">
-      <a href="{CG_HOME}" title="CoinGecko"><img src="assets/coingecko-lockup.svg" alt="CoinGecko"></a>
+      <a class="cgchip" href="{CG_HOME}" title="CoinGecko"><img src="assets/coingecko-lockup.svg" alt="CoinGecko"></a>
       <a href="{GT_HOME}" title="GeckoTerminal"><img src="assets/geckoterminal-lockup.svg" alt="GeckoTerminal"></a>
       <a href="{CG_API}">CoinGecko API</a>
     </div>

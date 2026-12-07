@@ -53,7 +53,7 @@ CoinGecko data is the core of the brief. Every USD figure on the public demo com
 | `GET /simple/price?ids=solana&vs_currencies=usd` | SOL price |
 | `GET /simple/token_price/solana?contract_addresses=…&vs_currencies=usd` | SPL token prices, including stables |
 | `GET /onchain/networks/solana/tokens/{address}?include=top_pools` | Token market data and the deepest listed pool (reserve, 24-hour volume, created-at) |
-| `GET /onchain/networks/solana/tokens/{address}/info` | Token Info flags: mint/freeze authority, honeypot field, GT Score, holder count, top-10 share |
+| `GET /onchain/networks/solana/tokens/{address}/info` | Token Info flags: mint/freeze authority, honeypot field, GT rating, holder count, top-10 share |
 | `GET /onchain/networks/solana/tokens/{address}/top_holders` | Top holder list (used as supporting context) |
 | `GET /onchain/pools/megafilter?networks=solana` | Newly seen Solana pools for the "notable new pools" section |
 
@@ -67,7 +67,7 @@ Attribution follows the [CoinGecko attribution guide](https://brand.coingecko.co
 
 Solana is used through **read-only on-chain data**. The scanner calls `getSlot` and `getBlock` with `commitment: "finalized"` on a Solana JSON-RPC endpoint. It never asks a user to connect a wallet, never signs, never sends a transaction, and never holds keys.
 
-The transfer heuristic is reused from [solwhale-watch](https://github.com/solwhalelabs/solwhale-watch) (MIT License): in each successful non-vote, non-stake transaction it pairs the largest net outflow with the largest net inflow. Swaps or internal moves between accounts that belong to the same entity can appear as transfers. The brief states that limitation on the page.
+The transfer heuristic is reused from [solwhale-watch](https://github.com/solwhalelabs/solwhale-watch) (MIT License): in each successful non-vote, non-stake transaction it pairs the largest net outflow with the largest net inflow. Swaps or moves between accounts that belong to the same entity can appear as transfers. The brief states that limitation on the page.
 
 ## Built from 1 Dec 2026
 
